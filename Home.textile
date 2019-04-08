@@ -1,0 +1,7 @@
+Every time you can choose either direction to slide. Every time you slide, all the pokers will move closer to the sliding direction. The system will randomly appear a poker in the blank area. The poker with the same number will eliminate each other.
+
+Contact Us: drsf37@163.com
+
+!http://i2.tiimg.com/653695/00335190f4498948.png!
+!http://i2.tiimg.com/653695/78e4669374e6f4b9.png!
+!http://i2.tiimg.com/653695/6beef152c6b45d02.png!
